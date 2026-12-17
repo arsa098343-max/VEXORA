@@ -1,0 +1,242 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VEXORA — About, Contact, FAQ &amp; Policies</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ivory-canvas': '#FAF6EF',
+        'pure-white': '#FFFFFF',
+        'champagne-gold': '#C6A15B',
+        'champagne-deep': '#A8843F',
+        'deep-espresso': '#2B2118',
+        'soft-beige': '#EFE6D8',
+        'success': '#1F6E4A',
+        'on-success': '#FFFFFF',
+        'warning': '#9A6700',
+        'on-warning': '#FFFFFF',
+        'danger': '#B42318',
+        'on-danger': '#FFFFFF',
+        'light-primary': '#7D5A1C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#C6A15B',
+        'light-on-primary-container': '#2B2118',
+        'light-secondary': '#6E553D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#EFE6D8',
+        'light-on-secondary-container': '#2B2118',
+        'light-tertiary': '#8C4A27',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#B42318',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#FAF6EF',
+        'light-on-background': '#2B2118',
+        'light-surface': '#FAF6EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5EFE4',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-high': '#EFE6D8',
+        'light-surface-container-highest': '#E5D9C6',
+        'light-on-surface': '#2B2118',
+        'light-on-surface-variant': '#5E4D3E',
+        'light-outline': '#8C7A68',
+        'light-outline-variant': '#EFE6D8',
+        'light-inverse-surface': '#2B2118',
+        'light-inverse-on-surface': '#FAF6EF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin-mobile': '16px',
+        'page-margin-desktop': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '600' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '600' }],
+        'mono-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'image-zoom': '500ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-zoom': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-ivory-canvas text-deep-espresso font-body antialiased selection:bg-champagne-gold selection:text-deep-espresso">
+  <div class="min-h-[1024px] flex flex-col bg-ivory-canvas" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <header class="sticky top-0 z-40 w-full bg-ivory-canvas border-b border-soft-beige">
+      <div class="max-w-[1360px] mx-auto px-page-margin-desktop h-20 flex items-center justify-between">
+        <a href="#top" class="flex items-center gap-gutter-sm">
+          <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs><linearGradient id="vexora-v-inf" x1="4" y1="4" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#C6A15B"></stop><stop offset="100%" stop-color="#A8843F"></stop></linearGradient></defs>
+            <rect x="1" y="1" width="34" height="34" rx="8" fill="#FAF6EF" stroke="#C6A15B" stroke-width="1.5"></rect>
+            <path d="M9.5 10L18 26.5L26.5 10H22.2L18 18.6L13.8 10H9.5Z" fill="url(#vexora-v-inf)"></path>
+            <path d="M16.2 10L18 13.5L19.8 10H16.2Z" fill="#2B2118"></path>
+          </svg>
+          <span class="font-headline text-headline-sm text-deep-espresso tracking-widest" data-design-text-token="headline-sm">VEXORA</span>
+        </a>
+        <nav aria-label="Maison Sections" class="flex items-center gap-gutter-lg">
+          <button type="button" onclick="openInfo(&#39;about&#39;)" class="info-tab font-label text-label-md text-light-primary" data-design-text-token="label-md">About</button>
+          <button type="button" onclick="openInfo(&#39;contact&#39;)" class="info-tab font-label text-label-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-md">Contact</button>
+          <button type="button" onclick="openInfo(&#39;faq&#39;)" class="info-tab font-label text-label-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-md">FAQ</button>
+          <button type="button" onclick="openInfo(&#39;shipping&#39;)" class="info-tab font-label text-label-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-md">Shipping &amp; Returns</button>
+          <button type="button" onclick="openInfo(&#39;legal&#39;)" class="info-tab font-label text-label-md text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-md">Privacy &amp; Terms</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-4xl w-full mx-auto px-page-margin-desktop py-section-sm flex flex-col gap-gutter-xl">
+
+      <!-- About VEXORA -->
+      <section id="info-about" class="info-panel rounded-xl bg-pure-white border border-soft-beige p-gutter-xl flex flex-col gap-gutter-md">
+        <span class="font-label text-label-sm text-light-primary uppercase tracking-widest" data-design-text-token="label-sm">The Maison</span>
+        <h1 class="font-display text-display-lg text-deep-espresso" data-design-text-token="display-lg">About VEXORA</h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose" data-design-text-token="body-lg">
+          Founded as an international flagship for enduring design, VEXORA curates tailored fashion, Swiss horology, flagship acoustics, botanical skincare, and architectural home objects under one roof.
+        </p>
+        <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+          Every piece in our catalog is sourced directly from partner ateliers in Milan, Geneva, Tokyo, and Paris, and dispatched worldwide with full authenticity documentation.
+        </p>
+      </section>
+
+      <!-- Contact Concierge -->
+      <section id="info-contact" class="info-panel rounded-xl bg-pure-white border border-soft-beige p-gutter-xl flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-lg text-deep-espresso" data-design-text-token="headline-lg">Contact Concierge</h2>
+        <div class="grid grid-cols-2 gap-gutter-lg">
+          <form onsubmit="event.preventDefault();" class="flex flex-col gap-gutter-sm">
+            <input type="text" placeholder="Your Name" required class="rounded-md bg-ivory-canvas border border-soft-beige px-gutter-md py-3 text-body-md text-deep-espresso placeholder:text-light-on-surface-variant focus:border-champagne-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+            <input type="email" placeholder="Email Address" required class="rounded-md bg-ivory-canvas border border-soft-beige px-gutter-md py-3 text-body-md text-deep-espresso placeholder:text-light-on-surface-variant focus:border-champagne-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+            <textarea rows="3" placeholder="How can our concierge assist?" class="rounded-md bg-ivory-canvas border border-soft-beige px-gutter-md py-3 text-body-md text-deep-espresso placeholder:text-light-on-surface-variant focus:border-champagne-gold focus:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold"></textarea>
+            <button type="submit" class="py-3 rounded-md bg-champagne-gold text-deep-espresso font-label text-label-md" data-design-text-token="label-md">Send Inquiry</button>
+          </form>
+          <div class="flex flex-col gap-gutter-sm">
+            <p class="font-title text-title-md text-deep-espresso" data-design-text-token="title-md">Private Client Desk</p>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">concierge@vexora-atelier.com</p>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Via Montenapoleone 14, 20121 Milano</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="info-faq" class="info-panel rounded-xl bg-pure-white border border-soft-beige p-gutter-xl flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-lg text-deep-espresso" data-design-text-token="headline-lg">Frequently Asked Questions</h2>
+        <details open class="rounded-md bg-ivory-canvas border border-soft-beige p-gutter-md">
+          <summary class="font-title text-title-md text-deep-espresso cursor-pointer" data-design-text-token="title-md">How are international duties and taxes handled?</summary>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">All orders ship Delivered Duty Paid (DDP) so no surprise customs fees are collected upon arrival.</p>
+        </details>
+        <details class="rounded-md bg-ivory-canvas border border-soft-beige p-gutter-md">
+          <summary class="font-title text-title-md text-deep-espresso cursor-pointer" data-design-text-token="title-md">Is Cash on Delivery available globally?</summary>
+          <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Cash on Delivery is supported across major metropolitan hubs in North America, Europe, and the UAE.</p>
+        </details>
+      </section>
+
+      <!-- Shipping & Returns + Privacy & Terms -->
+      <section id="info-shipping" class="info-panel rounded-xl bg-pure-white border border-soft-beige p-gutter-xl flex flex-col gap-gutter-sm">
+        <h2 class="font-headline text-headline-md text-deep-espresso" data-design-text-token="headline-md">Shipping &amp; Returns</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Orders over $250 qualify for complimentary DHL Express international shipping (2–4 business days). Unworn items with original seals intact may be returned within 30 days via complimentary courier pickup.
+        </p>
+      </section>
+
+      <section id="info-legal" class="info-panel rounded-xl bg-pure-white border border-soft-beige p-gutter-xl grid grid-cols-2 gap-gutter-lg">
+        <div>
+          <h2 class="font-headline text-headline-md text-deep-espresso mb-gutter-xs" data-design-text-token="headline-md">Privacy Policy</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Client data is encrypted at rest and never sold or shared with third-party brokers.</p>
+        </div>
+        <div>
+          <h2 class="font-headline text-headline-md text-deep-espresso mb-gutter-xs" data-design-text-token="headline-md">Terms of Service</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">All prices are listed in USD. Limited-edition capsules are subject to atelier allocation.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="bg-soft-beige border-t border-soft-beige py-section-sm px-page-margin-desktop">
+      <div class="max-w-[1360px] mx-auto flex items-center justify-between">
+        <span class="font-headline text-headline-sm text-deep-espresso tracking-widest" data-design-text-token="headline-sm">VEXORA</span>
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">© 2026 VEXORA International.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function openInfo(id) {
+      var el = document.getElementById('info-' + id);
+      if (el) el.scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+
+
+<script>
+document.addEventListener('click',e=>{const a=e.target.closest('a,button');if(!a)return;const t=(a.innerText||a.getAttribute('aria-label')||'').toLowerCase();
+const map=[['checkout','checkout.html'],['place order','confirmation.html'],['buy now','checkout.html'],['add to cart','cart.html'],['shopping_bag','cart.html'],['cart','cart.html'],['sign in','login.html'],['register','login.html'],['account','dashboard.html'],['person','dashboard.html'],['shop now','shop.html'],['shop','shop.html'],['about','about.html'],['contact','about.html'],['faq','about.html'],['admin','admin.html']];
+for(const [k,v] of map){if(t.includes(k)){e.preventDefault();location.href=v;return}}
+if(a.tagName==='A'&&a.getAttribute('href')==='#featured'){e.preventDefault();location.href='product.html'}});
+</script></body></html>
